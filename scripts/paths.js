@@ -1,22 +1,22 @@
 (function() {
     window.PATHS = {
         assets: {
-            style: '/Electronic-Introduction/styles/style.css',
-            icon: '/Electronic-Introduction/res/Electronic.png'
+            style: 'styles/style.css',
+            icon: 'res/Electronic.png'
         },
         pages: {
-            index: '/Electronic-Introduction/index.html',
-            help: '/Electronic-Introduction/help.html',
-            manual: '/Electronic-Introduction/manual.html',
-            faq: '/Electronic-Introduction/faq.html',
-            support: '/Electronic-Introduction/support.html',
-            feedback: '/Electronic-Introduction/feedback.html',
-            credits: '/Electronic-Introduction/credits.html',
-            privacy: '/Electronic-Introduction/privacy.html',
-            terms: '/Electronic-Introduction/terms.html'
+            index: 'index.html',
+            help: 'help.html',
+            manual: 'manual.html',
+            faq: 'faq.html',
+            support: 'support.html',
+            feedback: 'feedback.html',
+            credits: 'credits.html',
+            privacy: 'privacy.html',
+            terms: 'terms.html'
         },
         external: {
-            manager: '/Electronic-Manager/pages/login.html',
+            manager: '/manager/pages/login.html',
             download: 'https://github.com/12yierye/Electronic-Client/releases'
         }
     };
