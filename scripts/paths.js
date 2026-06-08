@@ -16,7 +16,7 @@
             terms: 'terms.html'
         },
         external: {
-            manager: '/manager/pages/login.html',
+            manager: '/manager/',
             download: 'https://github.com/12yierye/Electronic-Client/releases'
         }
     };
