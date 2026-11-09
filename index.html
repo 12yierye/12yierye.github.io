@@ -14,6 +14,7 @@
         <a data-page="index" href="index.html" class="nav-logo"><img class="nav-logo-icon" width="20" height="20" src="res/Electronic.png" alt="">Electronic</a>
         <div class="nav-links" id="navLinks">
             <a href="#features">功能特性</a>
+            <a href="#showcase">产品预览</a>
             <a href="#advantages">项目优势</a>
             <a data-page="help" href="help.html">使用帮助</a>
             <a href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">GitHub</a>
@@ -36,7 +37,13 @@
         <div class="hero-shape"></div>
     </div>
     <div class="hero-content">
-        <div class="hero-badge">&#x1f389; 首款 AI + 定时调度的智能传输系统</div>
+        <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 3 1.7 4.2L18 9l-4.3 1.8L12 15l-1.7-4.2L6 9l4.3-1.8Z"/>
+                <path d="M18.5 15.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8Z"/>
+            </svg>
+            首款 AI + 定时调度的智能传输系统
+        </div>
         <h1 class="hero-title">
             用对话驱动<br>
             <span class="highlight">文件传输的未来</span>
@@ -50,9 +57,15 @@
             <a data-page="download" href="#" target="_blank" rel="noopener" class="btn btn-download">下载客户端</a>
         </div>
     </div>
-    <div class="scroll-indicator">
-        向下滚动
-        <span></span>
+    <div class="hero-preview">
+        <div class="hero-preview-glow"></div>
+        <div class="hero-window">
+            <div class="hero-window-bar">
+                <span class="window-dots"><i></i><i></i><i></i></span>
+                <span class="window-title">Electronic · AI 助手</span>
+            </div>
+            <img src="res/screenshots/app-ai-dark.png" width="1440" height="900" alt="Electronic 客户端 AI 助手界面，展示定时发送任务确认">
+        </div>
     </div>
 </section>
 
@@ -64,25 +77,137 @@
     </div>
     <div class="features-grid">
         <div class="feature-card reveal reveal-delay-1">
-            <div class="feature-icon">&#x1f4ac;</div>
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/>
+                    <path d="M8 9h8M8 12.5h5"/>
+                </svg>
+            </div>
             <h3>智能对话交互</h3>
             <p>通过自然语言与 AI 进行交互，发出指令控制文件发送。无需复杂的操作界面，只需简单的对话即可完成所有操作。</p>
         </div>
         <div class="feature-card reveal reveal-delay-2">
-            <div class="feature-icon">&#x23f0;</div>
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3.5 2"/>
+                </svg>
+            </div>
             <h3>定时文件发送</h3>
             <p>支持设置指定时间自动发送文件给目标用户，确保信息准时送达。教师可以提前安排课件发送时间。</p>
         </div>
         <div class="feature-card reveal reveal-delay-3">
-            <div class="feature-icon">&#x1f465;</div>
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+            </div>
             <h3>多角色支持</h3>
             <p>提供教师端和接收端两种角色。教师端可向其他教师或学生发送课件，接收端专门用于接收文件。</p>
         </div>
         <div class="feature-card reveal reveal-delay-4">
-            <div class="feature-icon">&#x1f4e4;</div>
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"/>
+                    <path d="M22 2 11 13"/>
+                </svg>
+            </div>
             <h3>灵活传输方式</h3>
             <p>教师可以随时向接收端或其他教师发送课件，支持多种文件格式，满足不同教学需求。</p>
         </div>
+    </div>
+</section>
+
+<section class="section section-showcase" id="showcase">
+    <div class="section-header reveal">
+        <div class="section-tag">Interface</div>
+        <h2 class="section-title">看得见的产品 <span class="highlight">细节</span></h2>
+        <p class="section-desc">从一句话指令到准点送达，每个环节都有清晰的界面反馈</p>
+    </div>
+
+    <div class="showcase-list">
+        <article class="showcase-row reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-ai-flow.png" width="1440" height="900" loading="lazy" alt="AI 对话界面：通过提问确认要发送的资料">
+                    <figcaption class="showcase-chip">AI 助手</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">01 — AI 对话</div>
+                <h3>一句话，把复杂的操作讲清楚</h3>
+                <p>不需要在菜单里层层点击。告诉 AI 要发什么、发给谁、什么时候发，它会逐项确认后再执行，避免误发。</p>
+                <div class="showcase-tags">
+                    <span>自然语言指令</span>
+                    <span>多轮澄清</span>
+                    <span>执行前确认</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="showcase-row reverse reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-schedule.png" width="1420" height="595" loading="lazy" alt="AI 自动整理出的定时发送任务，包含文件、接收方、发送时间与附言">
+                    <figcaption class="showcase-chip showcase-chip--corner">定时任务</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">02 — 定时调度</div>
+                <h3>提前安排，准点送达</h3>
+                <p>设定时间后由调度器在后台自动执行，课件、通知、成绩单都能预约发送，任务状态与发送结果都会即时反馈。</p>
+                <div class="showcase-tags">
+                    <span>精确到分钟</span>
+                    <span>定时队列</span>
+                    <span>状态通知</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="showcase-row reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-files.png" width="1440" height="900" loading="lazy" alt="文件管理界面，展示已保存文件的发布者、大小与发布时间">
+                    <figcaption class="showcase-chip">文件管理</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">03 — 文件管理</div>
+                <h3>资料集中管理，随取随发</h3>
+                <p>上传后的课件与资料统一出现在文件中转站，支持拖拽上传、公开发布与下载，接收方无需额外配置即可获取。</p>
+                <div class="showcase-tags">
+                    <span>拖拽上传</span>
+                    <span>集中列表</span>
+                    <span>一键下载</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="showcase-row reverse reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-library.png" width="1440" height="900" loading="lazy" alt="内容库界面，展示自动归档的课件、讲义与练习">
+                    <figcaption class="showcase-chip">内容库</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">04 — 内容库</div>
+                <h3>课件与讲义，沉淀成自己的资料库</h3>
+                <p>生成与上传的资料会自动归档到内容库，按课件、讲义、练习筛选，搜索后即可直接再次发送。</p>
+                <div class="showcase-tags">
+                    <span>自动归档</span>
+                    <span>类型筛选</span>
+                    <span>重复使用</span>
+                </div>
+            </div>
+        </article>
     </div>
 </section>
 
