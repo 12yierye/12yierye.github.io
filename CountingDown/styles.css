@@ -2729,3 +2729,39 @@ code {
         animation: none;
     }
 }
+
+.dev-grid {
+    grid-template-columns: 1fr;
+    max-width: 780px;
+    gap: 0;
+    align-items: start;
+}
+
+.dev-doc-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+    padding: 10px 16px;
+    border: 1px solid rgba(106, 169, 255, 0.32);
+    border-radius: 10px;
+    background: rgba(106, 169, 255, 0.08);
+    color: #a8ccff;
+    font-size: 13px;
+    font-weight: 600;
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.dev-doc-link:hover {
+    border-color: rgba(106, 169, 255, 0.7);
+    background: rgba(106, 169, 255, 0.14);
+    color: #d6e8ff;
+}
+
+.dev-doc-link span {
+    transition: transform 0.2s ease;
+}
+
+.dev-doc-link:hover span {
+    transform: translateX(3px);
+}

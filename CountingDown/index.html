@@ -500,43 +500,10 @@
         <p class="shot-note">以上界面按应用风格绘制为虚拟演示，进入可视区域后会自动循环放大；画面中的选中、开关与草稿状态对应真实交互。</p>
     </section>
 
-    <section class="section" id="craft">
-        <div class="section-head">
-            <div>
-                <p class="kicker">04 / Craft</p>
-                <h2>看起来简单，实现不简单</h2>
-            </div>
-            <p class="section-note">一个常驻桌面的透明窗口，背后要处理系统合成、鼠标命中、草稿预览与更新安装。</p>
-        </div>
-
-        <div class="craft-grid">
-            <article class="craft">
-                <span class="craft-tag">Windows</span>
-                <h3>透明窗口的三层兜底</h3>
-                <p>分层窗口在显示后可能不重绘。程序统一走带 1px 抖动重绘的显示入口，启动时检测系统透明效果，关闭时自动切到不透明模式，也保留手动开关。</p>
-            </article>
-            <article class="craft">
-                <span class="craft-tag">Editing</span>
-                <h3>草稿式编辑</h3>
-                <p>编辑子页里的改动只是草稿，桌面卡片实时预览；点「保存」才真正落盘。中途离开会提示，避免把没想好的调整覆盖掉。</p>
-            </article>
-            <article class="craft">
-                <span class="craft-tag">Installer</span>
-                <h3>自己写的安装器</h3>
-                <p>不用 NSIS 向导，自绘 C# 安装器：选项、解压、完成三步，深色界面与应用同源；按当前用户安装，不弹 UAC，覆盖安装会重建快捷方式。</p>
-            </article>
-            <article class="craft">
-                <span class="craft-tag">Updater</span>
-                <h3>在线更新与校验</h3>
-                <p>读取 Release 里的 <code>latest.yml</code>，下载安装包并做 sha512 校验，通过后重启安装。更新源、代理与失败提示都可以配置。</p>
-            </article>
-        </div>
-    </section>
-
     <section class="section download-section" id="download">
         <div class="download-panel">
             <div class="download-copy">
-                <p class="kicker">05 / Download</p>
+                <p class="kicker">04 / Download</p>
                 <h2>现在就可以装上</h2>
                 <p>Windows 10 / 11，安装到当前用户目录，不弹 UAC。首次运行会提示「未知发布者」，因为安装包没有代码签名——这是预期行为。</p>
                 <a class="btn btn-primary" href="https://github.com/12yierye/CountingDown/releases/latest" target="_blank" rel="noopener">
@@ -567,7 +534,7 @@
     <section class="section" id="versions">
         <div class="section-head">
             <div>
-                <p class="kicker">06 / Changelog</p>
+                <p class="kicker">05 / Changelog</p>
                 <h2>版本走到哪里</h2>
             </div>
             <p class="section-note">从第一版到现在，重点一直在「让设置更好找、让卡片更像自己的」。</p>
@@ -578,7 +545,7 @@
                 <span class="release-version">1.2.6</span>
                 <div class="release-body">
                     <h3>首次启动引导</h3>
-                    <p>全新安装后弹出六步引导，右侧是真实卡片的等比预览；任意一步都能跳过，「关于」里可以随时重看。安装器进度页的叠字也一并修掉。</p>
+                    <p>全新安装后弹出六步引导，右侧是真实卡片的等比预览；任意一步都能跳过，「关于」里可以随时重看。</p>
                 </div>
             </article>
             <article class="release">
@@ -609,7 +576,7 @@
     <section class="section" id="dev">
         <div class="dev-grid">
             <div class="dev-copy">
-                <p class="kicker">07 / Development</p>
+                <p class="kicker">06 / Development</p>
                 <h2>Electron + Vue 3，零运行时登录</h2>
                 <p>卡片渲染进程自绘，不引入 UI 库，保证常驻时足够轻；主进程负责窗口、托盘、快捷键、配置与更新。设置界面用 Vue 3 + Element Plus，类型由 TypeScript 统一约束。</p>
                 <div class="tech-chips">
@@ -622,64 +589,8 @@
                     <span>vue-i18n 10</span>
                     <span>C# Installer</span>
                 </div>
-                <div class="dev-links">
-                    <a class="text-link" href="https://github.com/12yierye/CountingDown" target="_blank" rel="noopener">源码与文档 <span>→</span></a>
-                    <a class="text-link" href="https://github.com/12yierye/CountingDown/blob/main/docs/FAQ.md" target="_blank" rel="noopener">常见问题 <span>→</span></a>
-                    <a class="text-link" href="https://github.com/12yierye/CountingDown/blob/main/NOTES.md" target="_blank" rel="noopener">开发笔记 <span>→</span></a>
-                </div>
+                <a class="dev-doc-link" href="https://github.com/12yierye/CountingDown/tree/main/docs" target="_blank" rel="noopener">开发者文档 <span>→</span></a>
             </div>
-            <div class="code-card">
-                <div class="code-head"><span>Terminal</span><span>pnpm</span></div>
-                <pre><code><span class="c-muted"># 安装依赖</span>
-pnpm install
-
-<span class="c-muted"># 开发模式（渲染层热更新）</span>
-pnpm dev
-
-<span class="c-muted"># 主进程 + 渲染层类型检查</span>
-pnpm typecheck
-
-<span class="c-muted"># 构建并打包安装器</span>
-pnpm dist</code></pre>
-                <div class="code-foot">需要 Node 18+ 与 pnpm</div>
-            </div>
-        </div>
-    </section>
-
-    <section class="section" id="faq">
-        <div class="section-head">
-            <div>
-                <p class="kicker">08 / FAQ</p>
-                <h2>几个常见问题</h2>
-            </div>
-            <p class="section-note">更完整的说明在仓库的 FAQ 里，包括更新失败与开发环境的坑。</p>
-        </div>
-
-        <div class="faq-list">
-            <details>
-                <summary>卡片不见了怎么办？</summary>
-                <p>托盘图标左键单击切换显示，也可以按快捷键（默认 <kbd>ScrollLock</kbd>）。如果位置跑到屏幕外，托盘右键「吸附到右上角」强制复位。</p>
-            </details>
-            <details>
-                <summary>设置里改了，桌面卡片没变？</summary>
-                <p>全局设置即时生效并写盘。先确认卡片没有被隐藏、选中的那一项没有被停用。注意编辑子页里的改动是草稿，点「保存」才会生效。</p>
-            </details>
-            <details>
-                <summary>怎么让某一项不跟着全局颜色变？</summary>
-                <p>进该项编辑页，打开「外观覆盖」总开关，再勾选要改的项。没勾的继续跟随全局；「跟随全局」与「自定义」可以逐项混用。</p>
-            </details>
-            <details>
-                <summary>快捷键按了没反应？</summary>
-                <p><kbd>ScrollLock</kbd> 可能被其他软件占用。到设置里重新录制一个组合键，例如 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>。</p>
-            </details>
-            <details>
-                <summary>卸载后配置还在吗？</summary>
-                <p>在。配置保存在 <code>%APPDATA%\countingdown\config.json</code>，卸载不会删除，重装不用重新设置。想彻底清掉就手动删这个目录。</p>
-            </details>
-            <details>
-                <summary>检查更新提示「更新源不存在」？</summary>
-                <p>Release 里没有 <code>latest.yml</code>。更新器先取这个清单，只有安装包是不够的；也可以直接到 Releases 手动下载覆盖安装。</p>
-            </details>
         </div>
     </section>
 </main>
@@ -696,7 +607,6 @@ pnpm dist</code></pre>
         <div class="footer-links">
             <a href="https://github.com/12yierye/CountingDown/releases/latest" target="_blank" rel="noopener">下载</a>
             <a href="https://github.com/12yierye/CountingDown" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://github.com/12yierye/CountingDown/blob/main/README.md" target="_blank" rel="noopener">README</a>
             <a href="../">个人主页</a>
         </div>
     </div>
