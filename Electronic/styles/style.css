@@ -2240,3 +2240,16 @@ body.page-exit {
         text-align: left;
     }
 }
+
+.hero-badge a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.content-section h2 a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

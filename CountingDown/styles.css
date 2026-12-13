@@ -2850,3 +2850,17 @@ code {
         font-size: 10px;
     }
 }
+
+.eyebrow a,
+.fineprint a,
+.steps a {
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.eyebrow a:hover,
+.fineprint a:hover,
+.steps a:hover {
+    color: #a8ccff;
+}
