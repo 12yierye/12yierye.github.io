@@ -65,13 +65,29 @@
     </div>
     <div class="hero-preview">
         <div class="hero-preview-glow"></div>
-        <div class="hero-window">
-            <div class="hero-window-bar">
+        <button class="hero-window hero-window--button" type="button"
+                data-viewer-full="res/screenshots/app-ai-dark.png"
+                data-viewer-caption="Electronic · AI 助手与定时任务"
+                data-viewer-focus="18.75,22.22,56.25,35.56"
+                aria-label="查看 Electronic 完整界面">
+            <span class="hero-window-bar">
                 <span class="window-dots"><i></i><i></i><i></i></span>
                 <span class="window-title">Electronic · AI 助手</span>
-            </div>
-            <img src="res/screenshots/app-ai-dark.png" width="1440" height="900" alt="Electronic 客户端 AI 助手界面，展示定时发送任务与课件生成">
-        </div>
+            </span>
+            <span class="hero-window-media">
+                <picture>
+                    <source media="(max-width: 640px)" srcset="res/details/ai-task-mobile.png">
+                    <img src="res/details/ai-task.png" width="1620" height="640" alt="AI 助手生成的定时发送任务，包含文件、接收方与发送时间" decoding="async">
+                </picture>
+                <span class="hero-window-hint">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="6.5"/>
+                        <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                    </svg>
+                    查看完整界面
+                </span>
+            </span>
+        </button>
     </div>
 </section>
 
@@ -160,10 +176,37 @@
     <div class="showcase-list">
         <article class="showcase-row reveal">
             <div class="showcase-visual">
-                <span class="showcase-glow"></span>
-                <figure class="showcase-media">
-                    <img src="res/screenshots/app-ai-flow.png" width="1440" height="900" loading="lazy" alt="AI 对话界面：通过多轮提问确认要发送的资料">
-                    <figcaption class="showcase-chip">AI 助手</figcaption>
+                <figure class="focus-figure reveal" style="--detail-w: 540px">
+                    <button class="focus-open" type="button"
+                            data-viewer-full="res/screenshots/app-ai-flow.png"
+                            data-viewer-caption="AI 助手 · 多轮确认要发送的资料"
+                            data-viewer-focus="20.83,48.89,18.75,38.89"
+                            aria-label="放大查看 AI 对话界面">
+                        <span class="focus-frame">
+                            <img src="res/details/ai-flow.png" width="540" height="700" alt="AI 询问要发送哪份资料，并列出三个文件选项" decoding="async">
+                            <span class="focus-scan"></span>
+                            <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                            <span class="focus-zoom">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="11" cy="11" r="6.5"/>
+                                    <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                                </svg>
+                                点击放大
+                            </span>
+                        </span>
+                    </button>
+                    <figcaption class="focus-meta">
+                        <span class="focus-meta-label"><i></i>重点：多轮追问与附件选择</span>
+                        <button class="focus-context" type="button"
+                                data-viewer-full="res/screenshots/app-ai-flow.png"
+                                data-viewer-caption="AI 助手 · 多轮确认要发送的资料"
+                                data-viewer-focus="20.83,48.89,18.75,38.89"
+                                aria-label="查看完整界面与原图定位">
+                            <img src="res/screenshots/app-ai-flow.png" width="1440" height="900" alt="" aria-hidden="true" decoding="async">
+                            <span class="focus-box" style="--fx:20.83%;--fy:48.89%;--fw:18.75%;--fh:38.89%"></span>
+                            <span class="focus-context-tag">原图定位</span>
+                        </button>
+                    </figcaption>
                 </figure>
             </div>
             <div class="showcase-copy">
@@ -180,10 +223,37 @@
 
         <article class="showcase-row reverse reveal">
             <div class="showcase-visual">
-                <span class="showcase-glow"></span>
-                <figure class="showcase-media">
-                    <img src="res/screenshots/app-schedule.png" width="1420" height="595" loading="lazy" alt="AI 自动整理出的定时发送任务，包含文件、接收方、发送时间与附言">
-                    <figcaption class="showcase-chip showcase-chip--corner">定时任务</figcaption>
+                <figure class="focus-figure reveal" style="--detail-w: 660px">
+                    <button class="focus-open" type="button"
+                            data-viewer-full="res/screenshots/app-schedule.png"
+                            data-viewer-caption="定时调度 · 任务表格"
+                            data-viewer-focus="7.04,2.52,46.48,83.19"
+                            aria-label="放大查看定时任务界面">
+                        <span class="focus-frame">
+                            <img src="res/details/schedule.png" width="660" height="495" alt="定时任务表格：发送文件、接收方、发送时间与附言" decoding="async">
+                            <span class="focus-scan"></span>
+                            <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                            <span class="focus-zoom">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="11" cy="11" r="6.5"/>
+                                    <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                                </svg>
+                                点击放大
+                            </span>
+                        </span>
+                    </button>
+                    <figcaption class="focus-meta">
+                        <span class="focus-meta-label"><i></i>重点：一张表看清发什么、发给谁、何时发</span>
+                        <button class="focus-context" type="button"
+                                data-viewer-full="res/screenshots/app-schedule.png"
+                                data-viewer-caption="定时调度 · 任务表格"
+                                data-viewer-focus="7.04,2.52,46.48,83.19"
+                                aria-label="查看完整界面与原图定位">
+                            <img src="res/screenshots/app-schedule.png" width="1420" height="595" alt="" aria-hidden="true" decoding="async">
+                            <span class="focus-box" style="--fx:7.04%;--fy:2.52%;--fw:46.48%;--fh:83.19%"></span>
+                            <span class="focus-context-tag">原图定位</span>
+                        </button>
+                    </figcaption>
                 </figure>
             </div>
             <div class="showcase-copy">
@@ -200,10 +270,37 @@
 
         <article class="showcase-row reveal">
             <div class="showcase-visual">
-                <span class="showcase-glow"></span>
-                <figure class="showcase-media">
-                    <img src="res/screenshots/app-library.png" width="1440" height="900" loading="lazy" alt="内容库界面，展示自动归档的课件、讲义与练习">
-                    <figcaption class="showcase-chip">内容库</figcaption>
+                <figure class="focus-figure reveal" style="--detail-w: 800px">
+                    <button class="focus-open" type="button"
+                            data-viewer-full="res/screenshots/app-library.png"
+                            data-viewer-caption="内容库 · 课件与讲义归档"
+                            data-viewer-focus="16.67,18.89,43.06,35.56"
+                            aria-label="放大查看内容库界面">
+                        <span class="focus-frame">
+                            <img src="res/details/library.png" width="1240" height="640" alt="内容库中的课件、讲义与练习卡片，包含封面、标题、大小与时间" decoding="async">
+                            <span class="focus-scan"></span>
+                            <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                            <span class="focus-zoom">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="11" cy="11" r="6.5"/>
+                                    <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                                </svg>
+                                点击放大
+                            </span>
+                        </span>
+                    </button>
+                    <figcaption class="focus-meta">
+                        <span class="focus-meta-label"><i></i>重点：生成物自动归档，按类型直接复用</span>
+                        <button class="focus-context" type="button"
+                                data-viewer-full="res/screenshots/app-library.png"
+                                data-viewer-caption="内容库 · 课件与讲义归档"
+                                data-viewer-focus="16.67,18.89,43.06,35.56"
+                                aria-label="查看完整界面与原图定位">
+                            <img src="res/screenshots/app-library.png" width="1440" height="900" alt="" aria-hidden="true" decoding="async">
+                            <span class="focus-box" style="--fx:16.67%;--fy:18.89%;--fw:43.06%;--fh:35.56%"></span>
+                            <span class="focus-context-tag">原图定位</span>
+                        </button>
+                    </figcaption>
                 </figure>
             </div>
             <div class="showcase-copy">
@@ -220,10 +317,37 @@
 
         <article class="showcase-row reverse reveal">
             <div class="showcase-visual">
-                <span class="showcase-glow"></span>
-                <figure class="showcase-media">
-                    <img src="res/screenshots/app-files.png" width="1440" height="900" loading="lazy" alt="文件管理界面，展示已保存文件的发布者、大小与发布时间">
-                    <figcaption class="showcase-chip">文件管理</figcaption>
+                <figure class="focus-figure reveal" style="--detail-w: 780px">
+                    <button class="focus-open" type="button"
+                            data-viewer-full="res/screenshots/app-files.png"
+                            data-viewer-caption="文件管理 · 文件列表与发布者"
+                            data-viewer-focus="16.67,37.78,35.42,45.56"
+                            aria-label="放大查看文件管理界面">
+                        <span class="focus-frame">
+                            <img src="res/details/files.png" width="1020" height="820" alt="文件列表：文件名、发布者、类型与发布时间" decoding="async">
+                            <span class="focus-scan"></span>
+                            <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                            <span class="focus-zoom">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="11" cy="11" r="6.5"/>
+                                    <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                                </svg>
+                                点击放大
+                            </span>
+                        </span>
+                    </button>
+                    <figcaption class="focus-meta">
+                        <span class="focus-meta-label"><i></i>重点：文件与发布者集中在一张表里</span>
+                        <button class="focus-context" type="button"
+                                data-viewer-full="res/screenshots/app-files.png"
+                                data-viewer-caption="文件管理 · 文件列表与发布者"
+                                data-viewer-focus="16.67,37.78,35.42,45.56"
+                                aria-label="查看完整界面与原图定位">
+                            <img src="res/screenshots/app-files.png" width="1440" height="900" alt="" aria-hidden="true" decoding="async">
+                            <span class="focus-box" style="--fx:16.67%;--fy:37.78%;--fw:35.42%;--fh:45.56%"></span>
+                            <span class="focus-context-tag">原图定位</span>
+                        </button>
+                    </figcaption>
                 </figure>
             </div>
             <div class="showcase-copy">
@@ -419,8 +543,35 @@
 
 <button class="back-to-top" id="backToTop" aria-label="返回顶部">&uarr;</button>
 
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<div class="image-viewer" id="imageViewer" hidden>
+    <div class="viewer-backdrop" data-viewer-close></div>
+    <div class="viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="viewerCaption">
+        <div class="viewer-bar">
+            <span class="viewer-caption" id="viewerCaption"></span>
+            <div class="viewer-actions">
+                <button class="viewer-btn" type="button" id="viewerFocusBtn" aria-pressed="true">焦点</button>
+                <button class="viewer-btn" type="button" id="viewerZoomBtn">1:1</button>
+                <button class="viewer-btn viewer-btn--close" type="button" id="viewerClose">关闭</button>
+            </div>
+        </div>
+        <div class="viewer-stage" id="viewerStage">
+            <div class="viewer-canvas" id="viewerCanvas">
+                <img id="viewerImage" alt="">
+                <span class="viewer-focus" id="viewerFocus"></span>
+            </div>
+        </div>
+        <div class="viewer-foot">
+            <span id="viewerHint">滚轮或拖动查看细节</span>
+            <span>Esc 关闭</span>
+        </div>
+    </div>
+</div>
+
 <script src="scripts/paths.js"></script>
 <script src="scripts/shared.js"></script>
+<script src="scripts/viewer.js"></script>
 <script>
 (function() {
     var revealObserver = new IntersectionObserver(function(entries) {

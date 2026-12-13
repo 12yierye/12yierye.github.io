@@ -63,16 +63,33 @@
         </div>
 
         <div class="hero-visual">
-            <div class="desktop-frame">
-                <div class="desktop-bar">
+            <button class="desktop-frame desktop-frame--button" type="button"
+                    data-viewer-full="assets/screenshots/01-widget-on-desktop.png"
+                    data-viewer-caption="倒数日 · Windows 桌面实拍"
+                    data-viewer-focus="63.28,1.39,31.25,29.17"
+                    aria-label="查看完整桌面实拍">
+                <span class="desktop-bar">
                     <span class="window-dots"><i></i><i></i><i></i></span>
                     <span class="desktop-title">Windows 11 · 桌面</span>
-                </div>
-                <img src="assets/screenshots/01-widget-on-desktop.png" width="1024" height="576" alt="倒数日卡片显示在 Windows 桌面右上角">
-            </div>
+                </span>
+                <span class="desktop-media">
+                    <picture>
+                        <source media="(max-width: 700px)" srcset="assets/details/widget.png">
+                        <img src="assets/screenshots/01-widget-on-desktop.png" width="1280" height="720" alt="倒数日卡片显示在 Windows 桌面右上角" decoding="async">
+                    </picture>
+                    <span class="desktop-zoom">点击查看完整桌面</span>
+                </span>
+            </button>
+            <button class="hero-widget" type="button"
+                    data-viewer-full="assets/screenshots/01-widget-on-desktop.png"
+                    data-viewer-caption="倒数日 · 桌面卡片实拍"
+                    data-viewer-focus="63.28,1.39,31.25,29.17"
+                    aria-label="放大查看桌面卡片">
+                <img src="assets/details/widget.png" width="400" height="210" alt="倒数日卡片实际显示效果：元旦还有 68 天" decoding="async">
+                <span class="hero-widget-label">实际卡片 · 68 天</span>
+            </button>
             <span class="float-tag tag-a">透明卡片</span>
             <span class="float-tag tag-b">四角吸附</span>
-            <span class="float-tag tag-c">鼠标穿透</span>
         </div>
     </section>
 
@@ -275,33 +292,140 @@
             <p class="section-note">右侧实时预览、单项编辑、全局外观与预设主题，都在同一个设置窗口里完成。</p>
         </div>
 
-        <div class="shot-grid">
-            <figure class="shot">
-                <button class="shot-media" type="button" data-src="assets/screenshots/02-countdown-list.png" data-caption="倒数日列表">
-                    <img src="assets/screenshots/02-countdown-list.png" width="1024" height="680" loading="lazy" alt="倒数日列表与启用状态">
+        <div class="screens-list">
+            <figure class="focus-figure reveal" style="--detail-w: 770px">
+                <button class="focus-open" type="button"
+                        data-viewer-full="assets/screenshots/02-countdown-list.png"
+                        data-viewer-caption="倒数日列表 · 单选决定桌面显示"
+                        data-viewer-focus="16.61,6.57,67.31,27.6"
+                        aria-label="放大查看倒数日列表">
+                    <span class="focus-frame">
+                        <img src="assets/details/list.png" width="770" height="210" alt="倒数日列表：元旦、跨年旅行等条目，包含启用开关与当前显示标记" decoding="async">
+                        <span class="focus-scan"></span>
+                        <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                        <span class="focus-zoom">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="6.5"/>
+                                <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                            </svg>
+                            点击放大
+                        </span>
+                    </span>
                 </button>
-                <figcaption><strong>倒数日列表</strong><span>单项启用、桌面显示与快捷操作</span></figcaption>
+                <figcaption class="focus-meta">
+                    <span class="focus-meta-label"><i></i>重点：单选决定桌面显示，启用状态一眼可见</span>
+                    <button class="focus-context" type="button"
+                            data-viewer-full="assets/screenshots/02-countdown-list.png"
+                            data-viewer-caption="倒数日列表 · 单选决定桌面显示"
+                            data-viewer-focus="16.61,6.57,67.31,27.6"
+                            aria-label="查看完整界面与原图定位">
+                        <img src="assets/screenshots/02-countdown-list.png" width="1144" height="761" alt="" aria-hidden="true" decoding="async">
+                        <span class="focus-box" style="--fx:16.61%;--fy:6.57%;--fw:67.31%;--fh:27.6%"></span>
+                        <span class="focus-context-tag">原图定位</span>
+                    </button>
+                </figcaption>
             </figure>
-            <figure class="shot">
-                <button class="shot-media" type="button" data-src="assets/screenshots/03-edit-live-preview.png" data-caption="编辑与实时预览">
-                    <img src="assets/screenshots/03-edit-live-preview.png" width="1024" height="680" loading="lazy" alt="编辑倒数日并实时预览">
+
+            <figure class="focus-figure reveal" style="--detail-w: 910px">
+                <button class="focus-open" type="button"
+                        data-viewer-full="assets/screenshots/03-edit-live-preview.png"
+                        data-viewer-caption="编辑倒数日 · 草稿与实时预览"
+                        data-viewer-focus="16.61,4.6,79.55,61.1"
+                        aria-label="放大查看编辑与实时预览界面">
+                    <span class="focus-frame">
+                        <img src="assets/details/edit.png" width="910" height="465" alt="编辑倒数日：名称、日期类型、显示模式，顶部显示桌面卡片实时预览" decoding="async">
+                        <span class="focus-scan"></span>
+                        <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                        <span class="focus-zoom">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="6.5"/>
+                                <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                            </svg>
+                            点击放大
+                        </span>
+                    </span>
                 </button>
-                <figcaption><strong>编辑与草稿</strong><span>改动先预览，点保存才写盘</span></figcaption>
+                <figcaption class="focus-meta">
+                    <span class="focus-meta-label"><i></i>重点：改动先在桌面预览，点保存才写盘</span>
+                    <button class="focus-context" type="button"
+                            data-viewer-full="assets/screenshots/03-edit-live-preview.png"
+                            data-viewer-caption="编辑倒数日 · 草稿与实时预览"
+                            data-viewer-focus="16.61,4.6,79.55,61.1"
+                            aria-label="查看完整界面与原图定位">
+                        <img src="assets/screenshots/03-edit-live-preview.png" width="1144" height="761" alt="" aria-hidden="true" decoding="async">
+                        <span class="focus-box" style="--fx:16.61%;--fy:4.6%;--fw:79.55%;--fh:61.1%"></span>
+                        <span class="focus-context-tag">原图定位</span>
+                    </button>
+                </figcaption>
             </figure>
-            <figure class="shot">
-                <button class="shot-media" type="button" data-src="assets/screenshots/04-global-appearance.png" data-caption="全局外观">
-                    <img src="assets/screenshots/04-global-appearance.png" width="1024" height="680" loading="lazy" alt="全局外观设置与右侧实时预览">
+
+            <figure class="focus-figure reveal" style="--detail-w: 954px">
+                <button class="focus-open" type="button"
+                        data-viewer-full="assets/screenshots/04-global-appearance.png"
+                        data-viewer-caption="全局外观 · 参数与实时预览"
+                        data-viewer-focus="16.61,7.23,83.39,62.42"
+                        aria-label="放大查看全局外观界面">
+                    <span class="focus-frame">
+                        <img src="assets/details/appearance.png" width="954" height="475" alt="全局外观：字体、卡片背景、透明度、宽度与圆角，右侧实时预览元旦卡片" decoding="async">
+                        <span class="focus-scan"></span>
+                        <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                        <span class="focus-zoom">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="6.5"/>
+                                <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                            </svg>
+                            点击放大
+                        </span>
+                    </span>
                 </button>
-                <figcaption><strong>全局外观</strong><span>背景、文字、预览与高级参数</span></figcaption>
+                <figcaption class="focus-meta">
+                    <span class="focus-meta-label"><i></i>重点：背景、透明度与圆角，右侧所见即所得</span>
+                    <button class="focus-context" type="button"
+                            data-viewer-full="assets/screenshots/04-global-appearance.png"
+                            data-viewer-caption="全局外观 · 参数与实时预览"
+                            data-viewer-focus="16.61,7.23,83.39,62.42"
+                            aria-label="查看完整界面与原图定位">
+                        <img src="assets/screenshots/04-global-appearance.png" width="1144" height="761" alt="" aria-hidden="true" decoding="async">
+                        <span class="focus-box" style="--fx:16.61%;--fy:7.23%;--fw:83.39%;--fh:62.42%"></span>
+                        <span class="focus-context-tag">原图定位</span>
+                    </button>
+                </figcaption>
             </figure>
-            <figure class="shot">
-                <button class="shot-media" type="button" data-src="assets/screenshots/05-preset-themes.png" data-caption="预设主题">
-                    <img src="assets/screenshots/05-preset-themes.png" width="1024" height="680" loading="lazy" alt="五套预设主题">
+
+            <figure class="focus-figure reveal" style="--detail-w: 944px">
+                <button class="focus-open" type="button"
+                        data-viewer-full="assets/screenshots/05-preset-themes.png"
+                        data-viewer-caption="预设主题 · 五套内置外观"
+                        data-viewer-focus="17.48,23.65,82.52,63.07"
+                        aria-label="放大查看预设主题界面">
+                    <span class="focus-frame">
+                        <img src="assets/details/presets.png" width="944" height="480" alt="五套预设主题：午夜蓝、晨雾白、樱花粉、极客绿、纸质便签" decoding="async">
+                        <span class="focus-scan"></span>
+                        <span class="focus-corners"><i></i><i></i><i></i><i></i></span>
+                        <span class="focus-zoom">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="6.5"/>
+                                <path d="m16 16 4 4M11 8.5v5M8.5 11h5"/>
+                            </svg>
+                            点击放大
+                        </span>
+                    </span>
                 </button>
-                <figcaption><strong>预设主题</strong><span>内置五套，也可以保存自己的</span></figcaption>
+                <figcaption class="focus-meta">
+                    <span class="focus-meta-label"><i></i>重点：五套主题一键切换，也能保存自己的</span>
+                    <button class="focus-context" type="button"
+                            data-viewer-full="assets/screenshots/05-preset-themes.png"
+                            data-viewer-caption="预设主题 · 五套内置外观"
+                            data-viewer-focus="17.48,23.65,82.52,63.07"
+                            aria-label="查看完整界面与原图定位">
+                        <img src="assets/screenshots/05-preset-themes.png" width="1144" height="761" alt="" aria-hidden="true" decoding="async">
+                        <span class="focus-box" style="--fx:17.48%;--fy:23.65%;--fw:82.52%;--fh:63.07%"></span>
+                        <span class="focus-context-tag">原图定位</span>
+                    </button>
+                </figcaption>
             </figure>
         </div>
-        <p class="shot-note">点击任意截图可以查看大图。</p>
+        <p class="shot-note">截图已按重点区域放大；仍可点击查看完整界面，打开后会直接落在重点处。</p>
     </section>
 
     <section class="section" id="craft">
@@ -506,12 +630,30 @@ pnpm dist</code></pre>
     </div>
 </footer>
 
-<div class="lightbox" id="lightbox" hidden>
-    <button class="lightbox-close" id="lightboxClose" aria-label="关闭">&times;</button>
-    <figure>
-        <img id="lightboxImg" alt="">
-        <figcaption id="lightboxCaption"></figcaption>
-    </figure>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<div class="image-viewer" id="imageViewer" hidden>
+    <div class="viewer-backdrop" data-viewer-close></div>
+    <div class="viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="viewerCaption">
+        <div class="viewer-bar">
+            <span class="viewer-caption" id="viewerCaption"></span>
+            <div class="viewer-actions">
+                <button class="viewer-btn" type="button" id="viewerFocusBtn" aria-pressed="true">焦点</button>
+                <button class="viewer-btn" type="button" id="viewerZoomBtn">全图</button>
+                <button class="viewer-btn viewer-btn--close" type="button" id="viewerClose">关闭</button>
+            </div>
+        </div>
+        <div class="viewer-stage" id="viewerStage">
+            <div class="viewer-canvas" id="viewerCanvas">
+                <img id="viewerImage" alt="">
+                <span class="viewer-focus" id="viewerFocus"></span>
+            </div>
+        </div>
+        <div class="viewer-foot">
+            <span id="viewerHint">已在重点区域 · 点击全图查看整体</span>
+            <span>Esc 关闭</span>
+        </div>
+    </div>
 </div>
 
 <script src="script.js"></script>
