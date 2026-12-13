@@ -52,7 +52,12 @@
     var stage = document.getElementById('demoStage');
     var themeButtons = document.querySelectorAll('.theme-btn');
     var preciseToggle = document.getElementById('preciseToggle');
+    var demoCard = document.getElementById('demoCard');
     var demoNum = document.getElementById('demoNum');
+    var demoPDays = document.getElementById('demoPDays');
+    var demoPHours = document.getElementById('demoPHours');
+    var demoPMinutes = document.getElementById('demoPMinutes');
+    var demoPSeconds = document.getElementById('demoPSeconds');
     var demoDate = document.getElementById('demoDate');
     var demoStatus = document.getElementById('demoStatus');
     var weekday = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
@@ -74,26 +79,30 @@
         var target = new Date(now.getFullYear() + 1, 0, 1);
         var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
         var days = Math.round((target - today) / 86400000);
+        var diffMs = target.getTime() - now.getTime();
+        var abs = Math.abs(diffMs);
+        var hours = Math.floor(abs / 3600000) % 24;
+        var minutes = Math.floor(abs / 60000) % 60;
+        var seconds = Math.floor(abs / 1000) % 60;
 
         demoNum.textContent = days;
+        demoPDays.textContent = days;
+        demoPHours.textContent = pad(hours);
+        demoPMinutes.textContent = pad(minutes);
+        demoPSeconds.textContent = pad(seconds);
         demoDate.textContent = '1 月 1 日 · ' + weekday[target.getDay()];
+        demoStatus.textContent = '还有 ' + days + ' 天';
+    }
 
-        if (preciseToggle.checked) {
-            var tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
-            var remain = Math.max(0, Math.floor((tomorrow - now) / 1000));
-            var hours = Math.floor(remain / 3600);
-            var minutes = Math.floor((remain % 3600) / 60);
-            var seconds = remain % 60;
-            demoStatus.textContent = '还有 ' + days + '天' + pad(hours) + '时' + pad(minutes) + '分' + pad(seconds) + '秒';
-        } else {
-            demoStatus.textContent = '还有 ' + days + ' 天';
-        }
+    function applyPrecision() {
+        demoCard.classList.toggle('is-precise', preciseToggle.checked);
+        updateCountdown();
     }
 
     if (demoNum) {
         updateCountdown();
         setInterval(updateCountdown, 1000);
-        preciseToggle.addEventListener('change', updateCountdown);
+        preciseToggle.addEventListener('change', applyPrecision);
     }
 
     var progress = document.getElementById('scrollProgress');

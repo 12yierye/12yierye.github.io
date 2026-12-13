@@ -2765,3 +2765,88 @@ code {
 .dev-doc-link:hover span {
     transform: translateX(3px);
 }
+
+/* 精确到秒：与真实卡片一致，用「数字 + 单位」序列替换大号天数 */
+.demo-precise {
+    display: none;
+    align-items: baseline;
+    justify-content: center;
+    gap: 6px;
+    margin: 8px 0 4px;
+    color: var(--card-text, #eef5ff);
+    font-family: var(--card-font, "Microsoft YaHei", "Segoe UI", sans-serif);
+    font-weight: 700;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.demo-card.is-precise .demo-days {
+    display: none;
+}
+
+.demo-card.is-precise .demo-precise {
+    display: flex;
+}
+
+.demo-card.is-precise {
+    width: min(380px, 88%);
+}
+
+.demo-part {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 3px;
+}
+
+.demo-part b {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.demo-part small {
+    font-size: 11px;
+    font-weight: 400;
+    opacity: 0.72;
+}
+
+@media (max-width: 700px) {
+    .demo-card.is-precise {
+        width: 90%;
+    }
+
+    .demo-part b {
+        font-size: 26px;
+    }
+
+    .demo-part small {
+        font-size: 10px;
+    }
+}
+
+/* 精确模式在桌面端放大到接近真实卡片的视觉权重 */
+.demo-card.is-precise {
+    width: min(470px, 92%);
+}
+
+.demo-part b {
+    font-size: 40px;
+}
+
+.demo-part small {
+    font-size: 16px;
+}
+
+@media (max-width: 700px) {
+    .demo-card.is-precise {
+        width: 90%;
+    }
+
+    .demo-part b {
+        font-size: 26px;
+    }
+
+    .demo-part small {
+        font-size: 10px;
+    }
+}
