@@ -94,4 +94,29 @@
         transitionOverlay.classList.add('active');
         setTimeout(function() { window.location.href = href; }, 250);
     });
+
+    var scrollProgress = document.getElementById('scrollProgress');
+    if (scrollProgress) {
+        var updateProgress = function() {
+            var max = document.documentElement.scrollHeight - window.innerHeight;
+            var value = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+            scrollProgress.style.transform = 'scaleX(' + value + ')';
+        };
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        window.addEventListener('resize', updateProgress);
+        updateProgress();
+    }
+
+    var mockups = document.querySelectorAll('[data-mock]');
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (mockups.length && !reduceMotion && 'IntersectionObserver' in window) {
+        var mockObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                entry.target.classList.toggle('is-playing', entry.isIntersecting);
+            });
+        }, { threshold: 0.25 });
+        mockups.forEach(function(mockup) {
+            mockObserver.observe(mockup);
+        });
+    }
 })();
