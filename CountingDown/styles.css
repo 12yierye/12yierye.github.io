@@ -2562,6 +2562,13 @@ code {
     }
 
     .cd-side { display: none; }
+
+    .cd-mock[data-mock],
+    .cd-scene[data-mock] {
+        --zoom: 1.08 !important;
+        --ox: 50% !important;
+        --tx: 0% !important;
+    }
     .cd-titlebar { height: 24px; }
     .cd-content { padding: 10px 11px; }
 

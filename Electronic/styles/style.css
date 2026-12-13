@@ -2415,7 +2415,7 @@ body.page-exit {
 .e-skel--files { height: 100%; }
 .e-skel-drop { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px; border: 1px dashed #cbd5e1; border-radius: 9px; background: #fff; }
 .e-drop-square { width: 24px; height: 24px; border-radius: 7px; background: #eef2ff; }
-.e-skel-table { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; }
+.e-skel-table { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; margin: 0 6%; }
 .e-skel-table .e-skel-row { padding: 8px 10px; border-bottom: 1px solid #eef2f7; }
 .e-skel-table .e-skel-row:last-child { border-bottom: none; }
 .e-skel-head { background: #f1f5f9; }
