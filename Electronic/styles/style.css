@@ -25,6 +25,7 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 body {
@@ -33,6 +34,7 @@ body {
     color: var(--text);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
 }
 
 /* ===== Navigation ===== */
@@ -427,6 +429,7 @@ body {
     padding: 100px 24px;
     max-width: 1200px;
     margin: 0 auto;
+    scroll-margin-top: 72px;
 }
 
 .section-header {
@@ -550,6 +553,18 @@ body {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+}
+
+.arch-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+@media (max-width: 900px) {
+    .arch-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .advantage-item {
@@ -776,8 +791,36 @@ body {
 }
 
 .link-card .link-icon {
-    font-size: 2em;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     margin-bottom: 4px;
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.link-card .link-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+.links-grid.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 900px) {
+    .links-grid.cols-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .links-grid.cols-3 {
+        grid-template-columns: 1fr;
+    }
 }
 
 .link-card .link-title {
@@ -945,6 +988,15 @@ body {
     text-decoration: underline;
 }
 
+.content-section code {
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-family: "Cascadia Code", Consolas, "Courier New", monospace;
+    font-size: 0.88em;
+}
+
 @media (max-width: 768px) {
     .content-section {
         padding: 28px 20px;
@@ -1054,7 +1106,7 @@ body {
 }
 
 .footer-col h4 {
-    color: #fff;
+    color: var(--text);
     font-size: 0.95em;
     margin: 0 0 4px;
     font-weight: 600;
@@ -1169,6 +1221,16 @@ body {
     }
     .section-header {
         margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2em;
+    }
+
+    .hero-actions {
+        gap: 10px;
     }
 }
 

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>使用条款 - Electronic</title>
+    <meta name="description" content="Electronic 的授权、使用限制与免责说明。">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" href="res/electronic-icon.png">
+</head>
+<body>
+
+<nav class="nav" id="navbar">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo"><img class="nav-logo-icon" width="20" height="20" src="res/electronic-icon.png" alt="">Electronic</a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html#features">功能特性</a>
+            <a href="index.html#showcase">界面预览</a>
+            <a href="index.html#architecture">项目组成</a>
+            <a href="index.html#links">相关链接</a>
+            <a href="help.html">使用帮助</a>
+            <a href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="菜单">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        </button>
+    </div>
+</nav>
+
+<div class="page-hero">
+    <div class="page-hero-inner">
+        <a href="index.html" class="page-hero-back">&larr; 返回介绍页</a>
+        <h1 class="page-hero-title">使用条款</h1>
+    </div>
+</div>
+
+<div class="container">
+    <section class="content-section">
+        <h2>授权与免责</h2>
+
+        <h3>开源授权</h3>
+        <p>Electronic 各仓库按其根目录的 LICENSE 授权。客户端仓库当前使用 ISC 许可证；服务端、Rust 服务端与管理面板以各自仓库的 LICENSE 为准。使用、修改与分发前请先阅读对应许可证。</p>
+
+        <h3>自托管责任</h3>
+        <ul>
+            <li>服务端由部署者自行安装、配置与维护，账号体系、数据备份与访问控制由部署者负责。</li>
+            <li>请遵守所在地区关于数据存储、通信与隐私的法律法规。</li>
+            <li>公网部署时应使用 HTTPS / WSS、强密码与防火墙，避免直接暴露数据库与文件目录。</li>
+        </ul>
+
+        <h3>使用限制</h3>
+        <ul>
+            <li>不得使用本项目发送违法、侵权、骚扰或恶意内容。</li>
+            <li>不得绕过服务端鉴权、攻击他人实例或分发被篡改的安装包。</li>
+            <li>不得移除或伪造代码中的版权与许可声明。</li>
+        </ul>
+
+        <h3>AI 输出</h3>
+        <p>AI 生成的文字、课件与图片可能不准确或不完整，需要在发布前自行审核。模型服务由你选择的本地或云端供应商提供，其可用性、费用与数据处理适用对应供应商的条款。</p>
+
+        <h3>无担保</h3>
+        <p>本项目按“现状”提供，不附带任何明示或暗示的担保。因使用或无法使用本软件造成的直接或间接损失，作者与贡献者不承担责任。</p>
+
+        <h3>安装包</h3>
+        <p>当前安装包没有代码签名，Windows 可能提示“未知发布者”。请只从官方 GitHub Releases 下载，并在安装前确认文件来源。</p>
+
+        <p>继续下载或使用本项目，即表示你已阅读并同意以上说明。若不同意，请停止使用。</p>
+    </section>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-nav">
+            <div class="footer-col">
+                <h4>产品</h4>
+                <a href="index.html#features">功能特性</a>
+                <a href="index.html#showcase">界面预览</a>
+                <a href="index.html#architecture">项目组成</a>
+            </div>
+            <div class="footer-col">
+                <h4>文档</h4>
+                <a href="help.html">使用帮助</a>
+                <a href="faq.html">常见问题</a>
+                <a href="manual.html">用户手册</a>
+            </div>
+            <div class="footer-col">
+                <h4>项目</h4>
+                <a href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://github.com/12yierye/Electronic-Client/releases/latest" target="_blank" rel="noopener">版本发布</a>
+                <a href="../">个人主页</a>
+            </div>
+            <div class="footer-col">
+                <h4>关于</h4>
+                <a href="credits.html">鸣谢</a>
+                <a href="privacy.html">隐私说明</a>
+                <a href="terms.html">使用条款</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copy">&copy; 2025–2026 Electronic Project · FireOut · 开源项目</div>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="返回顶部">&uarr;</button>
+
+<script src="scripts/shared.js"></script>
+</body>
+</html>

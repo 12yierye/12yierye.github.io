@@ -2,7 +2,7 @@
     window.PATHS = {
         assets: {
             style: 'styles/style.css',
-            icon: 'res/Electronic.png'
+            icon: 'res/electronic-icon.png'
         },
         pages: {
             index: 'index.html',
@@ -16,8 +16,9 @@
             terms: 'terms.html'
         },
         external: {
-            manager: '/manager/',
-            download: 'https://github.com/12yierye/Electronic-Client/releases'
+            manager: 'https://github.com/12yierye/Electronic-Manager',
+            download: 'https://github.com/12yierye/Electronic-Client/releases/latest',
+            home: '../'
         }
     };
 })();

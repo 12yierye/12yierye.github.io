@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>快速上手 - Electronic</title>
+    <meta name="description" content="Electronic 的安装、服务器连接与 AI 配置指南。">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" href="res/electronic-icon.png">
+</head>
+<body>
+
+<nav class="nav" id="navbar">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo"><img class="nav-logo-icon" width="20" height="20" src="res/electronic-icon.png" alt="">Electronic</a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html#features">功能特性</a>
+            <a href="index.html#showcase">界面预览</a>
+            <a href="index.html#architecture">项目组成</a>
+            <a href="index.html#links">相关链接</a>
+            <a href="help.html">使用帮助</a>
+            <a href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="菜单">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        </button>
+    </div>
+</nav>
+
+<div class="page-hero">
+    <div class="page-hero-inner">
+        <a href="index.html" class="page-hero-back">&larr; 返回介绍页</a>
+        <h1 class="page-hero-title">快速上手</h1>
+    </div>
+</div>
+
+<div class="container">
+    <section class="content-section">
+        <h2>从安装到第一条消息</h2>
+        <p>Electronic 是客户端 + 服务端的结构。客户端负责界面、AI 调用与本地文件操作；服务端负责账号、消息、组织架构与文件存储。下面按顺序走一遍。</p>
+
+        <h3>1. 准备环境</h3>
+        <ul>
+            <li><strong>客户端：</strong>Windows 10 / 11，x64；建议 4 GB 以上内存，预留约 300 MB 磁盘空间。</li>
+            <li><strong>服务端：</strong>Node.js 18+（Node 版），或直接运行 Rust 版可执行文件；默认端口 3001。</li>
+            <li><strong>AI（可选）：</strong>本地 LM Studio，或任意 OpenAI 兼容的云端接口。</li>
+        </ul>
+
+        <h3>2. 安装客户端</h3>
+        <ol>
+            <li>在 <a href="https://github.com/12yierye/Electronic-Client/releases/latest" target="_blank" rel="noopener">Releases</a> 下载最新的 <code>Electronic x.y.z.exe</code>。</li>
+            <li>运行安装程序。安装包没有代码签名，Windows 提示“未知发布者”时选择“更多信息 → 仍要运行”。</li>
+            <li>按向导完成安装并启动。首次启动会进入登录页。</li>
+        </ol>
+
+        <h3>3. 连接服务器</h3>
+        <p>在登录页填写服务器地址，例如 <code>http://127.0.0.1:3001</code>。如果服务端同时提供公网与内网地址，可以在设置中分别配置；客户端会按当前网络选择可用线路。</p>
+        <ul>
+            <li>还没有账号时，在登录页切换到注册。</li>
+            <li>账号由服务端管理，换服务器需要重新注册或使用该服务器上的账号。</li>
+            <li>连接失败时先确认服务端已启动、端口未被防火墙拦截。</li>
+        </ul>
+
+        <h3>4. 配置 AI</h3>
+        <p>进入“设置 → AI 对话”，选择本地或云端：</p>
+        <ul>
+            <li><strong>本地：</strong>启动 LM Studio 并开启本地服务器，默认地址 <code>http://127.0.0.1:1234/v1</code>，选择已加载的模型。</li>
+            <li><strong>云端：</strong>填写 OpenAI 兼容接口的 Base URL、API Key 与模型名；也可以从接口拉取可用模型列表。</li>
+            <li>保存后回到 AI 对话页，发一条消息确认流式输出正常。</li>
+        </ul>
+
+        <h3>5. 常用入口</h3>
+        <ul>
+            <li><strong>AI：</strong>提问、规划任务、生成课件、调用工具。</li>
+            <li><strong>聊天：</strong>好友与群聊，支持文字、图片与文件。</li>
+            <li><strong>广播：</strong>按组织架构发送通知并查看已读回执。</li>
+            <li><strong>内容库：</strong>查看 AI 生成的课件与讲义，再次发送。</li>
+            <li><strong>文件：</strong>上传、下载与删除文件。</li>
+            <li><strong>设置：</strong>主题、语言、界面密度、通知、AI 与服务器地址。</li>
+        </ul>
+
+        <h3>6. 检查更新</h3>
+        <p>在“设置 → 关于”中手动检查更新；也可以在设置里开启启动时自动检查。更新包从 GitHub Releases 获取，网络受限时可以直接到发布页下载覆盖安装。</p>
+
+        <p>遇到具体问题，先看 <a href="faq.html">常见问题</a>；需要完整功能说明，看 <a href="manual.html">用户手册</a>。</p>
+    </section>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-nav">
+            <div class="footer-col">
+                <h4>产品</h4>
+                <a href="index.html#features">功能特性</a>
+                <a href="index.html#showcase">界面预览</a>
+                <a href="index.html#architecture">项目组成</a>
+            </div>
+            <div class="footer-col">
+                <h4>文档</h4>
+                <a href="help.html">使用帮助</a>
+                <a href="faq.html">常见问题</a>
+                <a href="manual.html">用户手册</a>
+            </div>
+            <div class="footer-col">
+                <h4>项目</h4>
+                <a href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://github.com/12yierye/Electronic-Client/releases/latest" target="_blank" rel="noopener">版本发布</a>
+                <a href="../">个人主页</a>
+            </div>
+            <div class="footer-col">
+                <h4>关于</h4>
+                <a href="credits.html">鸣谢</a>
+                <a href="privacy.html">隐私说明</a>
+                <a href="terms.html">使用条款</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copy">&copy; 2025–2026 Electronic Project · FireOut · 开源项目</div>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="返回顶部">&uarr;</button>
+
+<script src="scripts/shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic — AI 助手、即时通讯与课件生成</title>
+    <meta name="description" content="Electronic 是面向教学与办公场景的 Windows 桌面客户端：AI 对话与 Agent、PPT/DOC 课件生成、校内沟通、文件与定时任务。">
+    <meta property="og:title" content="Electronic — AI 助手、即时通讯与课件生成">
+    <meta property="og:description" content="把 AI、通讯与课件收进同一个 Windows 桌面窗口。">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#6366F1">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" href="res/electronic-icon.png">
+</head>
+<body>
+
+<nav class="nav" id="navbar">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo"><img class="nav-logo-icon" width="20" height="20" src="res/electronic-icon.png" alt="">Electronic</a>
+        <div class="nav-links" id="navLinks">
+            <a href="#features">功能特性</a>
+            <a href="#showcase">界面预览</a>
+            <a href="#architecture">项目组成</a>
+            <a href="#links">相关链接</a>
+            <a href="help.html">使用帮助</a>
+            <a href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="菜单">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        </button>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-shapes">
+        <div class="hero-shape"></div>
+        <div class="hero-shape"></div>
+        <div class="hero-shape"></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 3 1.7 4.2L18 9l-4.3 1.8L12 15l-1.7-4.2L6 9l4.3-1.8Z"/>
+                <path d="M18.5 15.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8Z"/>
+            </svg>
+            Windows 桌面客户端 · v1.1.3 · 开源
+        </div>
+        <h1 class="hero-title">
+            把 AI、通讯与课件<br>
+            <span class="highlight">收进同一个窗口</span>
+        </h1>
+        <p class="hero-subtitle">
+            Electronic 面向教学与办公场景，把 AI 对话、课件生成、校内沟通、文件与定时任务放进一个桌面应用。AI 既能接本地模型，也能接云端 OpenAI 兼容接口。
+        </p>
+        <div class="hero-actions">
+            <a href="#features" class="btn btn-primary">探索功能</a>
+            <a href="help.html" class="btn btn-secondary">快速上手</a>
+            <a href="https://github.com/12yierye/Electronic-Client/releases/latest" data-page="download" target="_blank" rel="noopener" class="btn btn-download">下载客户端</a>
+        </div>
+    </div>
+    <div class="hero-preview">
+        <div class="hero-preview-glow"></div>
+        <div class="hero-window">
+            <div class="hero-window-bar">
+                <span class="window-dots"><i></i><i></i><i></i></span>
+                <span class="window-title">Electronic · AI 助手</span>
+            </div>
+            <img src="res/screenshots/app-ai-dark.png" width="1440" height="900" alt="Electronic 客户端 AI 助手界面，展示定时发送任务与课件生成">
+        </div>
+    </div>
+</section>
+
+<section class="section" id="features">
+    <div class="section-header reveal">
+        <div class="section-tag">Features</div>
+        <h2 class="section-title">六个模块，一套 <span class="highlight">工作流</span></h2>
+        <p class="section-desc">从一句话提问，到一份能直接下发的课件，再到让学生准时收到</p>
+    </div>
+    <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/>
+                    <path d="M8 9h8M8 12.5h5"/>
+                </svg>
+            </div>
+            <h3>AI 对话与规划模式</h3>
+            <p>本地 LM Studio 或云端模型，流式回复、Markdown 与 KaTeX 公式、思考过程可视化。复杂任务可以先进入规划模式，让 AI 逐项追问后再执行。</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="6" cy="6" r="2.4"/>
+                    <circle cx="18" cy="6" r="2.4"/>
+                    <circle cx="12" cy="18" r="2.4"/>
+                    <path d="M8.4 6h7.2M7.2 8.1l3.4 7.4M16.8 8.1l-3.4 7.4"/>
+                </svg>
+            </div>
+            <h3>AI Agent 与工具调用</h3>
+            <p>AI 可以调用内置工具完成发送消息、查询联系人、搜索图片、生成课件、设定定时任务等操作，多个工具可链式执行，并在执行前确认。</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="12" rx="2"/>
+                    <path d="M12 16v4M8 20h8"/>
+                    <path d="M7 8h4M7 11h7"/>
+                </svg>
+            </div>
+            <h3>课件与讲义生成</h3>
+            <p>一句话生成 PPTX 课件或 DOCX 讲义，支持模板、自动配图、公式与五种幻灯片过渡。成品自动归档到内容库，可直接再次发送。</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-4">
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+            </div>
+            <h3>校内沟通</h3>
+            <p>好友、群聊、广播通知与组织架构树。支持已读回执、消息免打扰、在线状态与未读角标，公网和内网地址可以同时在线。</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+                    <path d="M12 11v5M9.5 13.5 12 16l2.5-2.5"/>
+                </svg>
+            </div>
+            <h3>文件与定时任务</h3>
+            <p>拖拽上传、流式下载、集中管理；消息与文件都能预约发送。断线自动重连，离线期间的消息与任务进入队列，恢复后继续执行。</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6Z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                </svg>
+            </div>
+            <h3>安全与个性化</h3>
+            <p>AES-256-GCM 端到端加密对话，JWT 鉴权与系统网络栈。深浅与自动主题、界面密度、简体中文 / English / 日本語，以及自动更新。</p>
+        </div>
+    </div>
+</section>
+
+<section class="section section-showcase" id="showcase">
+    <div class="section-header reveal">
+        <div class="section-tag">Interface</div>
+        <h2 class="section-title">看得见的 <span class="highlight">产品细节</span></h2>
+        <p class="section-desc">从一句话指令到准点送达，每个环节都有清晰的界面反馈</p>
+    </div>
+
+    <div class="showcase-list">
+        <article class="showcase-row reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-ai-flow.png" width="1440" height="900" loading="lazy" alt="AI 对话界面：通过多轮提问确认要发送的资料">
+                    <figcaption class="showcase-chip">AI 助手</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">01 — AI 对话</div>
+                <h3>一句话，把复杂的操作讲清楚</h3>
+                <p>不需要在菜单里层层点击。告诉 AI 要发什么、发给谁、什么时候发，它会逐项确认后再执行，避免误发；需要时还能顺带把资料生成课件。</p>
+                <div class="showcase-tags">
+                    <span>自然语言指令</span>
+                    <span>多轮澄清</span>
+                    <span>执行前确认</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="showcase-row reverse reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-schedule.png" width="1420" height="595" loading="lazy" alt="AI 自动整理出的定时发送任务，包含文件、接收方、发送时间与附言">
+                    <figcaption class="showcase-chip showcase-chip--corner">定时任务</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">02 — 定时调度</div>
+                <h3>提前安排，准点送达</h3>
+                <p>设定时间后由调度器在后台自动执行，课件、通知、成绩单都能预约发送，任务状态与发送结果都会即时反馈。</p>
+                <div class="showcase-tags">
+                    <span>精确到分钟</span>
+                    <span>定时队列</span>
+                    <span>状态通知</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="showcase-row reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-library.png" width="1440" height="900" loading="lazy" alt="内容库界面，展示自动归档的课件、讲义与练习">
+                    <figcaption class="showcase-chip">内容库</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">03 — 内容库</div>
+                <h3>课件与讲义，沉淀成资料库</h3>
+                <p>生成与上传的资料会自动归档到内容库，按课件、讲义、练习筛选，搜索后即可直接再次发送。</p>
+                <div class="showcase-tags">
+                    <span>自动归档</span>
+                    <span>类型筛选</span>
+                    <span>重复使用</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="showcase-row reverse reveal">
+            <div class="showcase-visual">
+                <span class="showcase-glow"></span>
+                <figure class="showcase-media">
+                    <img src="res/screenshots/app-files.png" width="1440" height="900" loading="lazy" alt="文件管理界面，展示已保存文件的发布者、大小与发布时间">
+                    <figcaption class="showcase-chip">文件管理</figcaption>
+                </figure>
+            </div>
+            <div class="showcase-copy">
+                <div class="showcase-kicker">04 — 文件管理</div>
+                <h3>资料集中管理，随取随发</h3>
+                <p>上传后的课件与资料统一出现在文件中转站，支持拖拽上传、公开发布与下载，接收方无需额外配置即可获取。</p>
+                <div class="showcase-tags">
+                    <span>拖拽上传</span>
+                    <span>集中列表</span>
+                    <span>一键下载</span>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section" id="architecture">
+    <div class="section-header reveal">
+        <div class="section-tag">Architecture</div>
+        <h2 class="section-title">一个项目，四个 <span class="highlight">组成部分</span></h2>
+        <p class="section-desc">客户端、两套服务端与管理面板，各自独立仓库，可单独部署</p>
+    </div>
+    <div class="arch-grid">
+        <div class="advantage-item reveal reveal-delay-1">
+            <div class="advantage-num">01</div>
+            <h4>Electronic-Client · 桌面客户端</h4>
+            <p>Vue 3 + Element Plus + Pinia + Electron 28。渲染进程通过 preload 暴露的 IPC 调用主进程，由主进程统一处理 HTTP、WebSocket、文件、模型与更新。支持 Windows x64。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-2">
+            <div class="advantage-num">02</div>
+            <h4>Electronic-Server · Node 服务端</h4>
+            <p>Express + ws。负责账号与鉴权、好友与群聊、组织架构、广播、文件分块上传下载、定时任务与离线消息，提供 REST 与 WebSocket 接口。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-1">
+            <div class="advantage-num">03</div>
+            <h4>Electronic-Server-Rust · Rust 服务端</h4>
+            <p>Axum + Tokio + SQLite 的同协议重写，适合长期常驻与低资源部署。与 Node 版共用客户端接口，可平滑替换。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-2">
+            <div class="advantage-num">04</div>
+            <h4>Electronic-Manager · 管理面板</h4>
+            <p>纯前端管理界面，无构建依赖。提供服务器概览、账户增删改查与角色分配、主题与通知设置，直接打开页面即可使用。</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="advantages">
+    <div class="section-header reveal">
+        <div class="section-tag">Design</div>
+        <h2 class="section-title">为什么这样 <span class="highlight">设计</span></h2>
+        <p class="section-desc">围绕真实的教学与办公流程做取舍，而不是堆功能</p>
+    </div>
+    <div class="advantages-list">
+        <div class="advantage-item reveal reveal-delay-1">
+            <div class="advantage-num">01</div>
+            <h4>本地与云端双模</h4>
+            <p>对话可以完全走本地 LM Studio，也可以接 DeepSeek、OpenAI、通义千问等云端接口，按场景选择。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-2">
+            <div class="advantage-num">02</div>
+            <h4>从备课到下发</h4>
+            <p>提问、生成课件、归档、定时发送、接收下载在同一条链路里完成，不需要在多个工具之间倒腾文件。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-3">
+            <div class="advantage-num">03</div>
+            <h4>公网与内网同时在线</h4>
+            <p>两套服务器地址可同时连接，会话键按网络源区分，切换网络时不丢消息、不串会话。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-1">
+            <div class="advantage-num">04</div>
+            <h4>可替换后端</h4>
+            <p>Node 与 Rust 两套服务端实现同一套接口，部署环境可以从轻量脚本一路换到常驻服务。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-2">
+            <div class="advantage-num">05</div>
+            <h4>桌面级安全</h4>
+            <p>对话内容使用 AES-256-GCM 端到端加密，接口使用 JWT 鉴权，更新请求走系统网络栈与证书。</p>
+        </div>
+        <div class="advantage-item reveal reveal-delay-3">
+            <div class="advantage-num">06</div>
+            <h4>开源可自托管</h4>
+            <p>客户端、服务端与管理面板都可以自行部署和修改，数据留在自己的服务器上。</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="links">
+    <div class="section-header reveal">
+        <div class="section-tag">Links</div>
+        <h2 class="section-title">相关 <span class="highlight">链接</span></h2>
+        <p class="section-desc">源码、服务端、管理面板与安装包</p>
+    </div>
+    <div class="links-grid cols-3">
+        <a class="link-card reveal" href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">
+            <span class="link-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="13" rx="2"/>
+                    <path d="M8 21h8M12 17v4"/>
+                </svg>
+            </span>
+            <span class="link-title">桌面客户端</span>
+            <span class="link-desc">Electronic-Client · Vue 3 + Electron</span>
+        </a>
+        <a class="link-card reveal reveal-delay-1" href="https://github.com/12yierye/Electronic-Server" target="_blank" rel="noopener">
+            <span class="link-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="7" rx="2"/>
+                    <rect x="3" y="14" width="18" height="7" rx="2"/>
+                    <path d="M7 6.5h.01M7 17.5h.01"/>
+                </svg>
+            </span>
+            <span class="link-title">Node 服务端</span>
+            <span class="link-desc">Electronic-Server · Express + WebSocket</span>
+        </a>
+        <a class="link-card reveal reveal-delay-2" href="https://github.com/12yierye/Electronic-Server-Rust" target="_blank" rel="noopener">
+            <span class="link-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16"/>
+                    <circle cx="8" cy="7" r="1.2"/>
+                    <circle cx="15" cy="12" r="1.2"/>
+                    <circle cx="10" cy="17" r="1.2"/>
+                </svg>
+            </span>
+            <span class="link-title">Rust 服务端</span>
+            <span class="link-desc">Electronic-Server-Rust · Axum + SQLite</span>
+        </a>
+        <a class="link-card reveal" href="https://github.com/12yierye/Electronic-Manager" target="_blank" rel="noopener">
+            <span class="link-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M9 3v18M9 9h12"/>
+                </svg>
+            </span>
+            <span class="link-title">管理面板</span>
+            <span class="link-desc">Electronic-Manager · 服务器与账户管理</span>
+        </a>
+        <a class="link-card reveal reveal-delay-1" href="https://github.com/12yierye/Electronic-Client/releases/latest" target="_blank" rel="noopener">
+            <span class="link-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12M7 10l5 5 5-5"/>
+                    <path d="M4 19h16"/>
+                </svg>
+            </span>
+            <span class="link-title">下载安装包</span>
+            <span class="link-desc">GitHub Releases · 最新 Windows 版本</span>
+        </a>
+        <a class="link-card reveal reveal-delay-2" href="../">
+            <span class="link-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m3 11 9-8 9 8"/>
+                    <path d="M5 10v10h14V10"/>
+                </svg>
+            </span>
+            <span class="link-title">个人主页</span>
+            <span class="link-desc">Thalassa · 12yierye</span>
+        </a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-nav">
+            <div class="footer-col">
+                <h4>产品</h4>
+                <a href="index.html#features">功能特性</a>
+                <a href="index.html#showcase">界面预览</a>
+                <a href="index.html#architecture">项目组成</a>
+            </div>
+            <div class="footer-col">
+                <h4>文档</h4>
+                <a href="help.html">使用帮助</a>
+                <a href="faq.html">常见问题</a>
+                <a href="manual.html">用户手册</a>
+            </div>
+            <div class="footer-col">
+                <h4>项目</h4>
+                <a href="https://github.com/12yierye/Electronic-Client" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://github.com/12yierye/Electronic-Client/releases/latest" target="_blank" rel="noopener">版本发布</a>
+                <a href="../">个人主页</a>
+            </div>
+            <div class="footer-col">
+                <h4>关于</h4>
+                <a href="credits.html">鸣谢</a>
+                <a href="privacy.html">隐私说明</a>
+                <a href="terms.html">使用条款</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copy">&copy; 2025–2026 Electronic Project · FireOut · 开源项目</div>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="返回顶部">&uarr;</button>
+
+<script src="scripts/paths.js"></script>
+<script src="scripts/shared.js"></script>
+<script>
+(function() {
+    var revealObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(function(el) {
+        revealObserver.observe(el);
+    });
+})();
+</script>
+
+</body>
+</html>
