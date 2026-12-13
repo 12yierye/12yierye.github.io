@@ -65,44 +65,35 @@
     </div>
     <div class="hero-preview">
         <div class="hero-preview-glow"></div>
-        <div class="ui-mock ui-mock--hero" data-mock style="--zoom: 1.06; --ox: 60%; --oy: 50%; --tx: 0%; --ty: -1%">
+        <div class="ui-mock ui-mock--hero" data-mock style="--zoom: 1.14; --ox: 50%; --oy: 57%; --tx: 0%; --ty: -2%">
             <div class="ui-camera">
                 <div class="e-window">
                     <div class="e-titlebar">
                         <span class="e-dots"><i></i><i></i><i></i></span>
-                        <span class="e-app">Electronic</span>
-                        <span class="e-user">李老师 · 初三(2)班</span>
+                        <span class="e-title-ph"></span>
+                        <span class="e-user-ph"></span>
                     </div>
                     <div class="e-tabs">
-                        <span class="e-tab is-active">AI</span>
-                        <span class="e-tab">聊天</span>
-                        <span class="e-tab">广播</span>
-                        <span class="e-tab">内容库</span>
-                        <span class="e-tab">文件</span>
-                        <span class="e-tab">设置</span>
-                        <span class="e-plan">规划模式 <i></i></span>
+                        <span class="e-tab-ph is-active"></span>
+                        <span class="e-tab-ph"></span>
+                        <span class="e-tab-ph"></span>
+                        <span class="e-tab-ph"></span>
+                        <span class="e-tab-ph"></span>
+                        <span class="e-tab-ph"></span>
+                        <span class="e-plan-ph"></span>
                     </div>
-                    <div class="e-main e-main--chat">
-                        <div class="e-chat">
-                            <div class="e-msg e-msg--user">
-                                <div class="e-bubble e-bubble--user">帮我把《第三章 一次函数》生成课件，明天早上发给初三(2)班。</div>
+                    <div class="e-main e-main--skeleton">
+                        <div class="e-skel-panel">
+                            <div class="e-skel-head"><span class="e-ai-dot"></span><i class="ph ph--lg" style="width:44%"></i></div>
+                            <div class="e-skel-row"><i class="ph" style="width:20%"></i><i class="ph" style="width:58%"></i></div>
+                            <div class="e-skel-row"><i class="ph" style="width:16%"></i><i class="ph" style="width:64%"></i></div>
+                            <div class="e-skel-key">
+                                <span class="s-label">发送时间</span>
+                                <span class="s-value">明天 08:00</span>
                             </div>
-                            <div class="e-msg e-msg--ai">
-                                <span class="e-avatar">AI</span>
-                                <div class="e-bubble e-bubble--ai">
-                                    <p class="e-line">已为你创建定时发送任务：</p>
-                                    <table class="e-task">
-                                        <tr><th>项目</th><th>内容</th></tr>
-                                        <tr><td>文件</td><td>《第三章 一次函数.pptx》</td></tr>
-                                        <tr><td>接收方</td><td>初三(2)班 · 42 人</td></tr>
-                                        <tr><td>发送时间</td><td>明天 08:00</td></tr>
-                                        <tr><td>附言</td><td>上课前请先预习</td></tr>
-                                    </table>
-                                    <span class="e-status e-pulse">任务已进入调度队列</span>
-                                </div>
-                            </div>
+                            <div class="e-skel-row"><i class="ph" style="width:24%"></i><i class="ph" style="width:50%"></i></div>
+                            <span class="e-skel-status"></span>
                         </div>
-                        <div class="e-inputbar"><span>输入消息，Enter 发送</span><span class="e-send">发送</span></div>
                     </div>
                 </div>
             </div>
@@ -195,7 +186,7 @@
     <div class="showcase-list">
         <article class="showcase-row reveal">
             <div class="showcase-visual">
-                <div class="ui-mock" data-mock style="--zoom: 1.08; --ox: 42%; --oy: 55%; --tx: 1%; --ty: -2%">
+                <div class="ui-mock" data-mock style="--zoom: 1.15; --ox: 50%; --oy: 44%; --tx: 0%; --ty: -2%">
                     <div class="ui-camera">
                         <div class="e-window">
                             <div class="e-titlebar">
@@ -212,36 +203,26 @@
                                 <span class="e-tab">设置</span>
                                 <span class="e-plan">规划模式 <i></i></span>
                             </div>
-                            <div class="e-main e-main--chat">
-                                <div class="e-chat e-chat--picker">
-                                    <div class="e-msg e-msg--user">
-                                        <div class="e-bubble e-bubble--user">下节课要用的资料，帮我明天上课前发给初三(2)班。</div>
+                            <div class="e-main e-main--skeleton">
+                                <div class="e-skel e-skel--picker">
+                                    <i class="ph ph--lg" style="width:56%"></i>
+                                    <div class="e-skel-option is-key">
+                                        <span class="e-file-square e-file-square--key"></span>
+                                        <span class="s-title">第三章 一次函数.pptx</span>
+                                        <span class="e-check"></span>
                                     </div>
-                                    <div class="e-msg e-msg--ai">
-                                        <span class="e-avatar">AI</span>
-                                        <div class="e-bubble e-bubble--ai e-picker">
-                                            <p class="e-line">要发送哪份资料？</p>
-                                            <div class="e-option is-selected">
-                                                <span class="e-file-ic e-file-ic--ppt">P</span>
-                                                <span class="e-option-text"><strong>第三章 一次函数.pptx</strong><em>课件 · 5.6 MB</em></span>
-                                                <span class="e-check"></span>
-                                            </div>
-                                            <div class="e-option">
-                                                <span class="e-file-ic e-file-ic--pdf">D</span>
-                                                <span class="e-option-text"><strong>一次函数课堂练习.pdf</strong><em>练习 · 2.3 MB</em></span>
-                                            </div>
-                                            <div class="e-option">
-                                                <span class="e-file-ic e-file-ic--doc">W</span>
-                                                <span class="e-option-text"><strong>期中复习讲义.docx</strong><em>讲义 · 844 KB</em></span>
-                                            </div>
-                                            <div class="e-actions">
-                                                <span class="e-btn e-btn--ghost">跳过</span>
-                                                <span class="e-btn e-btn--primary e-pulse">确定</span>
-                                            </div>
-                                        </div>
+                                    <div class="e-skel-option">
+                                        <span class="e-file-square"></span>
+                                        <i class="ph" style="width:62%"></i>
+                                        <span class="e-radio"></span>
                                     </div>
+                                    <div class="e-skel-option">
+                                        <span class="e-file-square"></span>
+                                        <i class="ph" style="width:50%"></i>
+                                        <span class="e-radio"></span>
+                                    </div>
+                                    <div class="e-skel-actions"><i class="e-btn-ph"></i><i class="e-btn-ph e-btn-ph--primary"></i></div>
                                 </div>
-                                <div class="e-inputbar"><span>输入消息，Enter 发送</span><span class="e-send">发送</span></div>
                             </div>
                         </div>
                     </div>
@@ -261,7 +242,7 @@
 
         <article class="showcase-row reverse reveal">
             <div class="showcase-visual">
-                <div class="ui-mock" data-mock style="--zoom: 1.08; --ox: 58%; --oy: 48%; --tx: -1%; --ty: -1%">
+                <div class="ui-mock" data-mock style="--zoom: 1.13; --ox: 50%; --oy: 59%; --tx: 0%; --ty: -1%">
                     <div class="ui-camera">
                         <div class="e-window">
                             <div class="e-titlebar">
@@ -278,24 +259,21 @@
                                 <span class="e-tab">设置</span>
                                 <span class="e-plan">规划模式 <i></i></span>
                             </div>
-                            <div class="e-main e-main--schedule">
-                                <div class="e-panel">
-                                    <div class="e-panel-head">
-                                        <strong>定时发送任务</strong>
-                                        <span class="e-badge e-badge--green e-pulse">已发送</span>
+                            <div class="e-main e-main--skeleton">
+                                <div class="e-skel-panel">
+                                    <div class="e-skel-row">
+                                        <i class="ph ph--lg" style="width:42%"></i>
+                                        <span class="e-skel-badge"></span>
                                     </div>
-                                    <table class="e-task">
-                                        <tr><th>项目</th><th>内容</th></tr>
-                                        <tr><td>文件</td><td>《第三章 一次函数.pptx》</td></tr>
-                                        <tr><td>接收方</td><td>初三(2)班 · 42 人</td></tr>
-                                        <tr><td>发送时间</td><td>今天 08:00</td></tr>
-                                        <tr><td>附言</td><td>上课前请先预习</td></tr>
-                                    </table>
-                                    <div class="e-progress"><span></span></div>
-                                    <div class="e-panel-foot">
-                                        <span>今天 08:00:03 已送达 42 位成员</span>
-                                        <span class="e-link">查看回执</span>
+                                    <div class="e-skel-row"><i class="ph" style="width:20%"></i><i class="ph" style="width:62%"></i></div>
+                                    <div class="e-skel-row"><i class="ph" style="width:18%"></i><i class="ph" style="width:66%"></i></div>
+                                    <div class="e-skel-key">
+                                        <span class="s-label">发送时间</span>
+                                        <span class="s-value">今天 08:00</span>
                                     </div>
+                                    <div class="e-skel-row"><i class="ph" style="width:26%"></i><i class="ph" style="width:52%"></i></div>
+                                    <div class="e-skel-progress"><span></span></div>
+                                    <div class="e-skel-row"><i class="ph" style="width:46%"></i></div>
                                 </div>
                             </div>
                         </div>
@@ -316,7 +294,7 @@
 
         <article class="showcase-row reveal">
             <div class="showcase-visual">
-                <div class="ui-mock" data-mock style="--zoom: 1.06; --ox: 52%; --oy: 52%; --tx: 0%; --ty: -1%">
+                <div class="ui-mock" data-mock style="--zoom: 1.14; --ox: 50%; --oy: 60%; --tx: 0%; --ty: 0%">
                     <div class="ui-camera">
                         <div class="e-window">
                             <div class="e-titlebar">
@@ -332,40 +310,60 @@
                                 <span class="e-tab">文件</span>
                                 <span class="e-tab">设置</span>
                             </div>
-                            <div class="e-main e-main--library">
-                                <div class="e-lib-head">
-                                    <div class="e-filter">
-                                        <span class="is-active">课件</span>
-                                        <span>讲义</span>
-                                        <span>练习</span>
-                                        <span>全部</span>
+                            <div class="e-main e-main--skeleton">
+                                <div class="e-skel e-skel--library">
+                                    <div class="e-skel-row">
+                                        <span class="e-chip-ph is-active"></span>
+                                        <span class="e-chip-ph"></span>
+                                        <span class="e-chip-ph"></span>
+                                        <span class="e-search-ph"></span>
                                     </div>
-                                    <span class="e-search">搜索资料</span>
-                                </div>
-                                <div class="e-cards">
-                                    <div class="e-card is-selected">
-                                        <div class="e-cover e-cover--ppt">PPTX</div>
-                                        <strong>第三章 一次函数</strong>
-                                        <span>12 页 · 5.6 MB · 10月24日</span>
-                                        <div class="e-card-actions"><span class="e-btn e-btn--sm e-pulse">再次发送</span></div>
-                                    </div>
-                                    <div class="e-card">
-                                        <div class="e-cover e-cover--ppt">PPTX</div>
-                                        <strong>二次函数图像与性质</strong>
-                                        <span>16 页 · 7.6 MB · 10月23日</span>
-                                        <div class="e-card-actions"><span class="e-btn e-btn--sm">再次发送</span></div>
-                                    </div>
-                                    <div class="e-card">
-                                        <div class="e-cover e-cover--doc">DOCX</div>
-                                        <strong>一次函数课堂练习</strong>
-                                        <span>练习 · 2.3 MB · 10月21日</span>
-                                        <div class="e-card-actions"><span class="e-btn e-btn--sm">再次发送</span></div>
-                                    </div>
-                                    <div class="e-card">
-                                        <div class="e-cover e-cover--doc">DOCX</div>
-                                        <strong>平行线的判定</strong>
-                                        <span>讲义 · 844 KB · 10月20日</span>
-                                        <div class="e-card-actions"><span class="e-btn e-btn--sm">再次发送</span></div>
+                                    <div class="e-skel-cards">
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--doc"></span>
+                                            <i class="ph" style="width:66%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--ppt"></span>
+                                            <i class="ph" style="width:78%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--doc"></span>
+                                            <i class="ph" style="width:72%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--ppt"></span>
+                                            <i class="ph" style="width:60%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card is-key">
+                                            <span class="e-cover e-cover--ppt"></span>
+                                            <span class="s-title">第三章 一次函数</span>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--doc"></span>
+                                            <i class="ph" style="width:70%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--ppt"></span>
+                                            <i class="ph" style="width:64%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--doc"></span>
+                                            <i class="ph" style="width:58%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-card">
+                                            <span class="e-cover e-cover--ppt"></span>
+                                            <i class="ph" style="width:74%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -387,7 +385,7 @@
 
         <article class="showcase-row reverse reveal">
             <div class="showcase-visual">
-                <div class="ui-mock" data-mock style="--zoom: 1.06; --ox: 55%; --oy: 58%; --tx: 0%; --ty: -2%">
+                <div class="ui-mock" data-mock style="--zoom: 1.14; --ox: 50%; --oy: 54%; --tx: 0%; --ty: -1%">
                     <div class="ui-camera">
                         <div class="e-window">
                             <div class="e-titlebar">
@@ -403,20 +401,41 @@
                                 <span class="e-tab is-active">文件</span>
                                 <span class="e-tab">设置</span>
                             </div>
-                            <div class="e-main e-main--files">
-                                <div class="e-drop">
-                                    <span class="e-drop-icon">↑</span>
-                                    <strong>拖拽文件到这里</strong>
-                                    <span>或点击选择文件</span>
-                                    <div class="e-upload"><span></span></div>
-                                    <em>上传完成 · 5.6 MB</em>
+                            <div class="e-main e-main--skeleton">
+                                <div class="e-skel e-skel--files">
+                                    <div class="e-skel-drop">
+                                        <span class="e-drop-square"></span>
+                                        <i class="ph ph--lg" style="width:38%"></i>
+                                        <div class="e-skel-progress"><span></span></div>
+                                    </div>
+                                    <div class="e-skel-table">
+                                        <div class="e-skel-row e-skel-head">
+                                            <i class="ph ph--xs" style="width:26%"></i>
+                                            <i class="ph ph--xs" style="width:18%"></i>
+                                            <i class="ph ph--xs" style="width:14%"></i>
+                                            <i class="ph ph--xs" style="width:12%"></i>
+                                        </div>
+                                        <div class="e-skel-row">
+                                            <i class="ph" style="width:36%"></i>
+                                            <i class="ph" style="width:16%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-key e-skel-key--file">
+                                            <span class="s-title">第三章 一次函数.pptx</span>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-row">
+                                            <i class="ph" style="width:30%"></i>
+                                            <i class="ph" style="width:14%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                        <div class="e-skel-row">
+                                            <i class="ph" style="width:42%"></i>
+                                            <i class="ph" style="width:18%"></i>
+                                            <span class="e-btn-ph e-btn-ph--sm"></span>
+                                        </div>
+                                    </div>
                                 </div>
-                                <table class="e-table">
-                                    <tr><th>文件名</th><th>发布者</th><th>大小</th><th>操作</th></tr>
-                                    <tr><td>第三章 一次函数.pptx</td><td>我</td><td>5.6 MB</td><td><span class="e-download e-pulse">下载</span></td></tr>
-                                    <tr><td>第二单元测验成绩.xlsx</td><td>我</td><td>2.3 MB</td><td><span class="e-download">下载</span></td></tr>
-                                    <tr><td>期中复习讲义.docx</td><td>我</td><td>844 KB</td><td><span class="e-download">下载</span></td></tr>
-                                </table>
                             </div>
                         </div>
                     </div>
